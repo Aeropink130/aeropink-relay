@@ -6,7 +6,7 @@ A Windows-local bridge between Grok Build and Telegram. Start a coding session o
 
 [![Experimental alpha](https://img.shields.io/badge/release-v0.2.2--alpha-7C3AED)](https://aeropink.dev) ![Windows](https://img.shields.io/badge/platform-Windows-141218) ![Node.js](https://img.shields.io/badge/Node.js-24%2B-141218)
 
-> **Experimental alpha candidate — not ready for production.** Real-world validation of v0.2.2 and the agent permission audit are pending. Use only a disposable project, separate Relay data directory and dedicated test bot. Do not use sensitive repositories or credentials. Remote approval is disabled, but Grok may execute its own tools without requesting ACP permission.
+> **Experimental public alpha — not ready for production.** Real-world validation of v0.2.2 and the agent permission audit are pending. Use only an isolated Windows VM or disposable Windows user account without access to valuable files, credentials or production systems, a disposable project, separate Relay data directory and dedicated test bot. A separate project folder alone is not a sandbox. Remote approval is disabled, but Grok may execute its own tools without requesting ACP permission.
 
 ## Why Relay?
 
@@ -25,10 +25,10 @@ Windows, Node.js 24 or newer, Grok Build installed and authenticated (`grok.exe`
 
 ## Getting started (isolated source build)
 
-These instructions are intended for the alpha once distribution is approved. Use a fresh checkout and a fresh data directory; do not install over a running Relay instance.
+These instructions are intended for experimental testing only. Use a fresh checkout and a fresh data directory; do not install over a running Relay instance.
 
 ```powershell
-git clone https://github.com/Aeropink130/aeropink-relay.git relay-alpha
+git clone --branch v0.2.2-alpha https://github.com/Aeropink130/aeropink-relay.git relay-alpha
 Set-Location relay-alpha
 npm ci
 npm run typecheck
@@ -76,7 +76,7 @@ Telegram bot conversations are not end-to-end encrypted. Prompt text and visible
 
 ## License and availability
 
-Licensed under the [MIT License](LICENSE). Free to use, modify and redistribute under its terms. Third-party components retain their own licenses. Public distribution is pending release validation; no download is available yet.
+Licensed under the [MIT License](LICENSE). Free to use, modify and redistribute under its terms. Third-party components retain their own licenses. The first distribution is source-only; no standalone executable, installer or npm package is provided. See [GitHub Releases](https://github.com/Aeropink130/aeropink-relay/releases) for the alpha source archive.
 
 An independent experiment by [Aeropink](https://aeropink.dev). Not affiliated with xAI or Telegram.
 
